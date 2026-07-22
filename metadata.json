@@ -1,0 +1,6 @@
+{
+  "name": "Surveyor Calculator",
+  "description": "An advanced surveying calculator featuring high-precision UTM conversions, coordinate geometry (COGO), intersections, triangulation, resections, and point storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
